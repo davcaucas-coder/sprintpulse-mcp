@@ -1,0 +1,118 @@
+Installing on demo site (verbose)...
+STDOUT: ▶️  GraphQL https://api.atlassian.com/graphql
+Query: 
+    query forge_cli_demoSite {
+  demoSite {
+    dfId
+    cloudName
+    siteUrl
+    status
+    createdAt
+    expiresAt
+  }
+}
+    
+Variables: {}
+◀️  GraphQL
+Request ID: fd9c702e6db6440fb67236dd485fe720
+Result: {
+  "demoSite": null
+}
+Error: No demo site found. Run forge site provision to create one, or use forge install --site <site> with another site.
+    at file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/command-line/register-installation-commands.js:33:23
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async Command.actionProcessor (file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/command-line/command.js:469:28)
+    at async Command.parseAsync (C:\Users\PC HOME\AppData\Roaming\npm\node_modules\@forge\cli\node_modules\commander\lib\command.js:1122:5)
+    at async Command.parse (file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/command-line/command.js:262:13)
+    at async main (file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/command-line/index.js:129:5)
+    at async file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/bin/cli.js:6:1
+
+
+Listing webtrigger URLs (verbose)...
+▶️  GraphQL https://api.atlassian.com/graphql
+Query: 
+    query forge_cli_getEcosystemInstallationsByApp($filter: AppInstallationsByAppFilter!, $first: Int, $after: String) {
+  ecosystem {
+    appInstallationsByApp(filter: $filter, first: $first, after: $after) {
+      nodes {
+        id
+        installationContext
+        secondaryInstallationContexts
+        appEnvironment {
+          key
+          type
+        }
+        appEnvironmentVersion {
+          isLatest
+          version
+          permissions {
+            scopes {
+              key
+            }
+            egress {
+              addresses
+            }
+          }
+        }
+        computeVersion {
+          isLatest
+          version
+          permissions {
+            scopes {
+              key
+            }
+            egress {
+              addresses
+            }
+          }
+        }
+      }
+      pageInfo {
+        hasNextPage
+        endCursor
+      }
+    }
+  }
+}
+    
+Variables: {
+  "filter": {
+    "apps": {
+      "ids": [
+        "ari:cloud:ecosystem::app/2a7955ca-9382-46a9-881a-89d69a24d91f"
+      ]
+    },
+    "appEnvironments": {
+      "types": [
+        "DEVELOPMENT"
+      ]
+    }
+  },
+  "first": 100
+}
+◀️  GraphQL
+Request ID: c2dd9827b8784265a313454ff55bd9e1
+Result: {
+  "ecosystem": {
+    "appInstallationsByApp": {
+      "nodes": [],
+      "pageInfo": {
+        "hasNextPage": false,
+        "endCursor": null
+      }
+    }
+  }
+}
+Error: The app is not installed anywhere.
+Run forge install to install your app on an Atlassian site.
+
+    at selectSingleInstallation (file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/installations/installation-helper.js:23:15)
+    at getInstallation (file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/command-line/register-webtrigger-commands.js:78:36)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/command-line/register-webtrigger-commands.js:121:30
+    at async Command.actionProcessor (file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/command-line/command.js:469:28)
+    at async Command.parseAsync (C:\Users\PC HOME\AppData\Roaming\npm\node_modules\@forge\cli\node_modules\commander\lib\command.js:1122:5)
+    at async Command.parse (file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/command-line/command.js:262:13)
+    at async main (file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/command-line/index.js:129:5)
+    at async file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/bin/cli.js:6:1
+

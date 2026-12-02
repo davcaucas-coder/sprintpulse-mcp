@@ -1,0 +1,26 @@
+
+Press Ctrl+C to cancel.
+
+✔ You are contributing to this Developer Space: SprintPulse.
+
+Creating an app in directory sprintpulse-mcp-forge.
+
+
+✔ Terms accepted. Continuing with app creation...
+
+Creating app...
+
+i Downloading template
+i Adding modules
+i Registering app
+i Creating environments
+i Installing dependencies
+
+√ Created sprintpulse-mcp
+
+Your app is ready to work on, deploy, and install. We created 3 environments you can deploy to: production, staging, development.
+
+Change to directory sprintpulse-mcp-forge to see your app files.
+
+Building with a team? Add contributors to your app from the Developer Console: https://developer.atlassian.com/console/myapps/2a7955ca-9382-46a9-881a-89d69a24d91f/manage/contributors?utm_source=forge-cli&utm_campaign=app-create
+

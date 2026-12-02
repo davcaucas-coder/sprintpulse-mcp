@@ -1,0 +1,19 @@
+Running forge lint --fix...
+Lint --fix: No issues found.
+
+
+Deploying...
+DEPLOY OK: Deploying your app to the development environment.
+Press Ctrl+C to cancel.
+
+Deploying sprintpulse-mcp to development...
+
+i Packaging app files
+i Uploading app
+i Validating manifest
+i Deploying to environment
+
+√ Deployed
+
+Deployed sprintpulse-mcp to the development environment.
+

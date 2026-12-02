@@ -1,0 +1,26 @@
+{
+  "name": "sprintpulse-mcp",
+  "version": "1.0.0",
+  "description": "SprintPulse MCP - AI-powered sprint health dashboard for Jira with MCP tool endpoints",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "build:all": "npm run build && npm run build:ui",
+    "build:ui": "cd static/dashboard && npm run build",
+    "deploy": "npm run build:all && forge deploy",
+    "tunnel": "npm run build && forge tunnel",
+    "lint": "eslint src/**/*.ts"
+  },
+  "dependencies": {
+    "@forge/api": "^4.0.0",
+    "@forge/resolver": "^1.5.0",
+    "@forge/storage": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0"
+  }
+}

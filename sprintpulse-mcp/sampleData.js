@@ -1,0 +1,160 @@
+"use strict";
+/**
+ * Sample sprint data for judges testing on empty Jira projects.
+ * Simulates a realistic mid-sprint scenario.
+ */
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.SAMPLE_DATA = void 0;
+exports.SAMPLE_DATA = {
+    sprintHealth: {
+        score: 71,
+        grade: 'C',
+        metrics: {
+            completionRate: 52,
+            blockerCount: 3,
+            unassignedCount: 2,
+            overdueCount: 1,
+            staleCount: 4,
+            totalIssues: 23,
+            doneIssues: 12,
+            inProgressIssues: 7,
+            toDoIssues: 4,
+        },
+        activeSprint: {
+            id: 'sample-sprint-42',
+            name: 'Sprint 42 — Payments v2',
+            startDate: new Date(Date.now() - 7 * 86400000).toISOString(),
+            endDate: new Date(Date.now() + 7 * 86400000).toISOString(),
+            daysRemaining: 7,
+        },
+        insights: [
+            '3 blockers require immediate attention',
+            '2 unassigned issues may cause delays',
+            '4 issues have had no activity for 3+ days',
+            '1 overdue issue needs re-scoping or escalation',
+        ],
+        scoreBreakdown: {
+            completionScore: 26,
+            blockerPenalty: 24,
+            stalePenalty: 15,
+            unassignedPenalty: 6,
+        },
+    },
+    blockers: {
+        blockers: [
+            {
+                key: 'PAY-123',
+                summary: 'Stripe webhook not firing in staging environment',
+                status: 'In Progress',
+                priority: 'Highest',
+                assignee: null,
+                assigneeAvatar: null,
+                dueDate: new Date(Date.now() - 2 * 86400000).toISOString().split('T')[0],
+                updatedAt: new Date(Date.now() - 4 * 86400000).toISOString(),
+                daysSinceUpdate: 4,
+                blockerType: 'high_priority',
+                blockerReasons: ['Priority: Highest', 'No assignee', 'Overdue by 2 days', 'No activity for 4 days'],
+                url: 'https://your-site.atlassian.net/browse/PAY-123',
+            },
+            {
+                key: 'PAY-98',
+                summary: 'PCI compliance review gate — blocked by security team',
+                status: 'Blocked',
+                priority: 'High',
+                assignee: 'Alice Chen',
+                assigneeAvatar: null,
+                dueDate: null,
+                updatedAt: new Date(Date.now() - 5 * 86400000).toISOString(),
+                daysSinceUpdate: 5,
+                blockerType: 'explicit_blocker',
+                blockerReasons: ['Status: Blocked', 'No activity for 5 days'],
+                url: 'https://your-site.atlassian.net/browse/PAY-98',
+            },
+            {
+                key: 'PAY-110',
+                summary: 'UI design sign-off needed for checkout flow',
+                status: 'In Review',
+                priority: 'Medium',
+                assignee: 'Bob Kim',
+                assigneeAvatar: null,
+                dueDate: null,
+                updatedAt: new Date(Date.now() - 3 * 86400000).toISOString(),
+                daysSinceUpdate: 3,
+                blockerType: 'stale',
+                blockerReasons: ['No activity for 3 days'],
+                url: 'https://your-site.atlassian.net/browse/PAY-110',
+            },
+            {
+                key: 'PAY-87',
+                summary: 'Refund endpoint returns 500 for multi-currency transactions',
+                status: 'Open',
+                priority: 'High',
+                assignee: null,
+                assigneeAvatar: null,
+                dueDate: null,
+                updatedAt: new Date(Date.now() - 86400000).toISOString(),
+                daysSinceUpdate: 1,
+                blockerType: 'unassigned',
+                blockerReasons: ['No assignee', 'Priority: High'],
+                url: 'https://your-site.atlassian.net/browse/PAY-87',
+            },
+        ],
+        summary: {
+            total: 4,
+            byType: { high_priority: 1, explicit_blocker: 1, stale: 1, unassigned: 1 },
+            criticalCount: 2,
+        },
+        generatedAt: new Date().toISOString(),
+    },
+    velocity: {
+        sprints: [
+            { sprintId: 's-37', sprintName: 'Sprint 37', committed: 45, completed: 38, completionRate: 84, startDate: '', endDate: '' },
+            { sprintId: 's-38', sprintName: 'Sprint 38', committed: 50, completed: 41, completionRate: 82, startDate: '', endDate: '' },
+            { sprintId: 's-39', sprintName: 'Sprint 39', committed: 42, completed: 44, completionRate: 100, startDate: '', endDate: '' },
+            { sprintId: 's-40', sprintName: 'Sprint 40', committed: 48, completed: 39, completionRate: 81, startDate: '', endDate: '' },
+            { sprintId: 's-41', sprintName: 'Sprint 41', committed: 46, completed: 42, completionRate: 91, startDate: '', endDate: '' },
+        ],
+        averageVelocity: 41,
+        trend: 'stable',
+        predictedNextSprint: 42,
+        insights: [
+            'Average velocity: 41 story points per sprint',
+            'Predicted next sprint: 42 story points',
+            'Velocity has been consistent over the last 5 sprints',
+        ],
+    },
+    actionItems: {
+        action_items: [
+            {
+                issue_key: 'PAY-123',
+                action: 'Assign immediately and unblock Stripe webhook investigation',
+                priority: 'Highest',
+                assignee: 'Unassigned',
+                reasons: ['Priority: Highest', 'No assignee', 'Overdue'],
+            },
+            {
+                issue_key: 'PAY-98',
+                action: 'Escalate PCI review to security team lead',
+                priority: 'High',
+                assignee: 'Alice Chen',
+                reasons: ['Explicitly blocked', 'Stale for 5 days'],
+            },
+            {
+                issue_key: 'PAY-87',
+                action: 'Assign backend engineer to investigate refund 500 error',
+                priority: 'High',
+                assignee: 'Unassigned',
+                reasons: ['No assignee', 'High priority'],
+            },
+            {
+                issue_key: 'PAY-110',
+                action: 'Schedule design review meeting — waiting too long for sign-off',
+                priority: 'Medium',
+                assignee: 'Bob Kim',
+                reasons: ['Stale for 3 days'],
+            },
+        ],
+        generated_at: new Date().toISOString(),
+    },
+};
+//# sourceMappingURL=sampleData.js.map

@@ -1,0 +1,18 @@
+Installing on demo site (verbose)...
+STDOUT: Error: [MISSING_INPUT] Missing required inputs for non-interactive mode.
+
+Missing inputs:
+ • -e, --environment [environment]   specify the environment (see your default environment by running forge settings list)
+
+Next: forge install --verbose --product Jira --demo-site --confirm-scopes --environment <environment> --non-interactive
+    at Command.ensureNonInteractiveOptions (file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/command-line/command.js:343:19)
+    at async Command.runPreActionChecks (file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/command-line/command.js:408:13)
+    at async Command.actionProcessor (file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/command-line/command.js:467:13)
+    at async Command.parseAsync (C:\Users\PC HOME\AppData\Roaming\npm\node_modules\@forge\cli\node_modules\commander\lib\command.js:1122:5)
+    at async Command.parse (file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/command-line/command.js:262:13)
+    at async main (file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/command-line/index.js:129:5)
+    at async file:///C:/Users/PC%20HOME/AppData/Roaming/npm/node_modules/@forge/cli/out/bin/cli.js:6:1
+
+STDERR: (node:21104) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Warning: Forge CLI supports Node.js 22.x or 24.x

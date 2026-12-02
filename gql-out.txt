@@ -1,0 +1,11 @@
+All DevConsoleMutation fields:
+  createDeveloperSpace(input: DevConsoleCreateDeveloperSpaceInput)
+  updateDeveloperSpaceMemberRoles(input: DevConsoleUpdateDeveloperSpaceMemberRolesInput)
+  updateDeveloperSpaceSettings(input: DevConsoleUpdateDeveloperSpaceSettingsInput)
+  assignDeveloperSpace(input: DevConsoleAssignDeveloperSpaceInput)
+  acceptAppBillingConsent(appIds: null, developerSpaceId: String)
+  publishDeveloperSpace(input: DevConsolePublishDeveloperSpaceInput)
+  archiveDeveloperSpace(input: DevConsoleArchiveDeveloperSpaceInput)
+  createAppTransfer(input: DevConsoleCreateAppTransferInput)
+  generateDistributionLink(appId: String, products: null)
+  updateDeveloperSpaceOrg(developerSpaceId: String, orgId: String)

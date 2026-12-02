@@ -1,0 +1,14 @@
+
+Press Ctrl+C to cancel.
+
+✔ You are contributing to this Developer Space: SprintPulse.
+
+Creating an app in directory sprintpulse-mcp-forge.
+
+
+✔ Terms accepted. Continuing with app creation...
+
+Creating app...
+
+i Downloading template
+Rerunning the command with --verbose may give more details.
